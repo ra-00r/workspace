@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F3EAE5; --surface: #FBF6F3; --rose: #D8B9B0; --brand: #74534E; --gold: #B99A67;
+  --ink: #4A3330; --muted: #8C726D; --line: rgba(116, 83, 78, 0.14);
+}
+.dark {
+  --bg: #211C1B; --surface: #332927; --rose: #B99086; --brand: #E6D3CC; --gold: #C7A66F;
+  --ink: #F1E6E1; --muted: #A99590; --line: rgba(199, 166, 111, 0.16);
+}
+body { @apply bg-bg text-ink font-sans antialiased; transition: background-color .25s, color .25s; }
+.card { @apply bg-surface border border-line rounded-2xl shadow-sm; }
